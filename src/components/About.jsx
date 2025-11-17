@@ -1,12 +1,13 @@
 function About() {
   return (
-    <section style={{ marginBottom: "30px" }}>
-      <h2 style={{ color: "#34495e" }}>About My Travel Dreams</h2>
+    <section className="container">
+      <h2 className="section-title">About My Travel Dreams</h2>
       <p>
-        I have always been fascinated by the beauty and diversity of the world. 
-        Traveling allows me to explore different cultures, foods, and traditions. 
-        My dream is to visit unique places that inspire me and help me grow as a person. 
-        Each destination I choose holds a special place in my heart.
+        Traveling opens doors to new cultures, breathtaking landscapes, and
+        unforgettable experiences. I dream of exploring the world, learning
+        from its diversity, and capturing memories that last a lifetime.
+        Every destination on my list inspires me in a unique way and fuels my
+        passion for adventure.
       </p>
     </section>
   );

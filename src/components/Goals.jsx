@@ -1,16 +1,16 @@
 function Goals() {
   const goals = [
-    "Visit all 7 continents at least once.",
-    "Try unique local cuisines in 10 different countries.",
-    "Learn basic phrases in 5 different languages.",
+    "Visit all 7 continents.",
+    "Try traditional foods in at least 10 different countries.",
+    "Learn basic phrases in 5 international languages.",
   ];
 
   return (
-    <section style={{ marginBottom: "30px" }}>
-      <h2 style={{ color: "#34495e" }}>My Travel Goals</h2>
-      <ul>
+    <section className="container">
+      <h2 className="section-title">My Travel Goals</h2>
+      <ul className="goals-list">
         {goals.map((goal, index) => (
-          <li key={index} style={{ marginBottom: "10px" }}>{goal}</li>
+          <li key={index}>{goal}</li>
         ))}
       </ul>
     </section>

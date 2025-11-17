@@ -5,7 +5,7 @@ import Goals from "./components/Goals";
 
 function App() {
   return (
-    <div style={{ fontFamily: "Arial, sans-serif", padding: "20px" }}>
+    <div>
       <Header />
       <About />
       <Destinations />
